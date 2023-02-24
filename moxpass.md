@@ -33,7 +33,7 @@ User can use Moxpass to help manage, remember, display, and generate secrets and
 > Operations related to a moxpass account object, such as list, add, add url, or add id, etc.
 
 
-moxpass-secret
+<a href="./moxpass-secret">moxpass-secret</a>
 
 > Operations related to user secrets, such as, reveal, generate, clip.
 
