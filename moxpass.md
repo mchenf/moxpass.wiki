@@ -21,36 +21,36 @@ User can use Moxpass to help manage, remember, display, and generate secrets and
 ## OPTIONS
 **-v** <br>
 **--version**
-Prints the current Moxpass version.
+> Prints the current Moxpass version.
 
 **-h** <br>
 **--help**
-Prints the synopsis and a list of commonly used commands.
+> Prints the synopsis and a list of commonly used commands.
 
 ## MOXPASS COMMANDS
 moxpass-account
 
-Operations related to a moxpass account object, such as list, add, add url, or add id, etc.
+> Operations related to a moxpass account object, such as list, add, add url, or add id, etc.
 
 
 moxpass-secret
 
-Operations related to user secrets, such as, reveal, generate, clip.
+> Operations related to user secrets, such as, reveal, generate, clip.
 
 
 moxpass-login
 
-Operations related to authenticating a moxpass login.
+> Operations related to authenticating a moxpass login.
 
 
 moxpass-config
 
-Operations related to getting and setting the moxpass configurations.
+> Operations related to getting and setting the moxpass configurations.
 
 
 moxpass-complete
 
-**[Internal Use]** This command helps the PowerShell console to provide tab auto-completion features.
+> **[Internal Use]** This command helps the PowerShell console to provide tab auto-completion features.
 
 
 

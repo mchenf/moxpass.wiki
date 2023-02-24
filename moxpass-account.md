@@ -21,6 +21,11 @@ There are certain operations that can only be done with an authenticated login s
 
 ***
 ## OPTIONS
+**-h** <br>
+**--help**
+> Prints the synopsis and a list of commonly used commands.
+
+## MOXPASS-ACCOUNT COMMANDS
 **list**
 > Print current moxpass account object details based on the arguments provided. Can print every object, or try to print a specific account object based on a friendly name, or a login URL.
 > *[No Authenticated Login Required]*
