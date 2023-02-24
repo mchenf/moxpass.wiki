@@ -28,7 +28,7 @@ User can use Moxpass to help manage, remember, display, and generate secrets and
 > Prints the synopsis and a list of commonly used commands.
 
 ## MOXPASS COMMANDS
-<a href="/moxpass-account">moxpass-account</a>
+<a href="./moxpass-account">moxpass-account</a>
 
 > Operations related to a moxpass account object, such as list, add, add url, or add id, etc.
 
