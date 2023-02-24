@@ -27,7 +27,7 @@ There are certain operations that can only be done with an authenticated login s
 
 ## MOXPASS-ACCOUNT COMMANDS
 **list**
-> Print current moxpass account object details based on the arguments provided. Can print every object, or try to print a specific account object based on a friendly name, or a login URL.
+> Print current moxpass account object details based on the arguments provided. Can print every object, or try to print a specific account object based on a friendly name, or a login URL.<br>
 > *[No Authenticated Login Required]*
 
 **add**
