@@ -1,19 +1,41 @@
-<h1 id="ao">Account, moxpass account object</h1>
-A moxpass account object is an object made up with a login URL with a User Identity - User Secret pair.
+<h1 id="a">A</h1>
+<h2 id="ao">Account, moxpass account object</h2>
+An object made up with one or multiple <a href="#lu">login URL</a> with their respective user <a href="#isp">identity-secret pair</a>.
 
-It gives an URL - ID - Secret pair a friendly name to invoke different moxpass commands.
-
-<h1 id="lu">URL, moxpass login URL</h1>
-A moxpass login URL represents an endpoint where user is prompt to provide a user identity, i.e., email, phone, etc.
-
-Usually, it is a namesake web url starting with http/https. Other formats are also accepted, descriptions like "MyNoteBookApp", or a local file url.
-
-<h1 id="ui">Identity, ID, moxpass user identity</h1>
-A moxpass user identity represents the part user is required to put in as "username" in any authentication prompt UI.
-
-<h1 id="isp">Identity-Secret Pair</h1>
+It allows for an assignment of a friendly name to be consumed when invoking different moxpass commands.
+<h1 id="b">B</h1>
+<h1 id="c">C</h1>
+<h1 id="d">D</h1>
+<h1 id="e">E</h1>
+<h1 id="f">F</h1>
+<h1 id="g">G</h1>
+<h1 id="h">H</h1>
+<h1 id="i">I</h1>
+<h2 id="isp">Identity-Secret Pair</h2>
 An identity-secret pair is a combination of 1:1 relationship between a <a href="#ui">moxpass user identity</a> and a <a href="#us">moxpass user secret</a>. If we are dealing with logins with sso (single sign-on), the same identity-secret pair can be reused.
+<h1 id="j">J</h1>
+<h1 id="k">K</h1>
+<h1 id="l">L</h1>
+<h2 id="lu">Login URL, moxpass login URL</h2>
+A moxpass login URL represents an endpoint where user is prompt to provide a <a href="#ui">user identity</a>, i.e., email, phone, etc., so that an authentication can be made via a <a href="us">user secret</a>.
 
-<h1 id="us"> Secret, moxpass user secret</h1>
-A moxpass user secret usually represents the part user is required to put in as "password" in any authentication prompt UI. Note that a moxpass user secret cannot be created without an identity. It almost always appear in an identity-secret pair.
+Usually, it is a namesake web url starting with http/https. Other formats are also accepted, i.e. descriptions like "MyNoteBookApp", virtual machines, database, or a local file url.
 
+<h1 id="m">M</h1>
+<h1 id="n">N</h1>
+<h1 id="o">O</h1>
+<h1 id="p">P</h1>
+<h1 id="q">Q</h1>
+<h1 id="r">R</h1>
+<h1 id="s">S</h1>
+<h1 id="t">T</h1>
+<h1 id="u">U</h1>
+<h2 id="ui">User Identity, ID, moxpass user identity</h2>
+A moxpass user identity represents the part user is required to put in as "username" in any authentication prompt UI.
+<h2 id="us">User Secret, moxpass user secret</h2>
+A moxpass user secret usually represents the part user is required to put in as "password" in any authentication prompt UI. Note that a moxpass user secret cannot be created without an <a href="#ui">identity</a>.
+<h1 id="v">V</h1>
+<h1 id="w">W</h1>
+<h1 id="x">X</h1>
+<h1 id="y">Y</h1>
+<h1 id="z">Z</h1>
