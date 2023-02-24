@@ -5,7 +5,7 @@ moxpass - mo's secrets & passwords manager
 ## SYNOPSIS
 ```
 moxpass [-v | --version] [-h | --help]
-        <command> [<args>]
+<command> [<args>]
 ```
 
 

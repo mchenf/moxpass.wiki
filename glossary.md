@@ -3,11 +3,20 @@
 An object made up with one or multiple <a href="#lu">login URL</a> with their respective user <a href="#isp">identity-secret pair</a>.
 
 It allows for an assignment of a friendly name to be consumed when invoking different moxpass commands.
+<h2 id="as">Authenticated Session</h2>
+An authenticated session is a
+<!--TODO: Complete #as-->
 <h1 id="b">B</h1>
+<h2 id="bc">Block Code, ASCII Block Code</h2>
+A 16 by 16 console graph made with ASCII block characters. Representing a SHA256 salted and hashed result of a given user secret.
+
+The purpose of the ascii block code is to give user a familiarity of which secret is being used without actually rendering the literal password.
 <h1 id="c">C</h1>
 <h1 id="d">D</h1>
 <h1 id="e">E</h1>
 <h1 id="f">F</h1>
+<h2 id="fn">Friendly Name</h2>
+An alphanumeric, maximum 6-character, human friendly, unique word used to identify different <a href="ao">moxpass account objects</a>.
 <h1 id="g">G</h1>
 <h1 id="h">H</h1>
 <h1 id="i">I</h1>

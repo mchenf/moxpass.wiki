@@ -5,12 +5,12 @@ moxpass-account - Manage a <a href="./glossary#ao">moxpass account object</a>
 ## SYNOPSIS
 ```
 moxpass account [-h | --help] 
-                [list [-a | --all | <Friendly_Name> | <Login_Url>]] 
-                [add <Friendly_Name> [<Login_Url>] [<User_Identity>]] 
-                [<Friendly_Name> url-add <Login_Url>]
-                [<Friendly_Name> url-del <Login_Url>]
-                [<Friendly_Name> id-add <User_Identity>]
-                [<Friendly_Name> id-del <User_Identity>]
+[list [-a | --all | <Friendly_Name> | <Login_Url>]] 
+[add <Friendly_Name> [<Login_Url>] [<User_Identity>]] 
+[<Friendly_Name> url-add <Login_Url>]
+[<Friendly_Name> url-del <Login_Url>]
+[<Friendly_Name> id-add <User_Identity>]
+[<Friendly_Name> id-del <User_Identity>]
 ```
 
 ***
