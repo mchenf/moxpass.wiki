@@ -26,7 +26,7 @@ An identity-secret pair is a combination of 1:1 relationship between a <a href="
 <h1 id="k">K</h1>
 <h1 id="l">L</h1>
 <h2 id="lu">Login URL, moxpass login URL</h2>
-A moxpass login URL represents an endpoint where user is prompt to provide a <a href="#ui">user identity</a>, i.e., email, phone, etc., so that an authentication can be made via a <a href="us">user secret</a>.
+A moxpass login URL represents an endpoint where user is prompt to provide a <a href="#ui">user identity</a>, i.e., email, phone, etc., so that an authentication can be made via a <a href="#us">user secret</a>.
 
 Usually, it is a namesake web url starting with http/https. Other formats are also accepted, i.e. descriptions like "MyNoteBookApp", virtual machines, database, or a local file url.
 
